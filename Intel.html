@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфоліо</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 16px;
+      font-family: Georgia, "Times New Roman", serif;
+      background: #f2c89b;
+      color: #2b1d12;
+    }
+    .container {
+      max-width: 480px;
+      margin: 0 auto;
+    }
+    .header-box, .card, .footer-box {
+      background: #f3c494;
+      border: 1.5px solid #9e6b3b;
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 14px;
+      text-align: center;
+    }
+    h1 {
+      margin: 0;
+      font-size: 28px;
+      letter-spacing: 1px;
+    }
+    .motto {
+      font-size: 13px;
+      letter-spacing: 0.5px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .photo {
+      width: 72%;
+      max-width: 280px;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 12px;
+      display: block;
+      margin: 0 auto 16px;
+    }
+    .info-box {
+      background: #a46d43;
+      color: #1d120a;
+      border-radius: 14px;
+      padding: 18px;
+      text-align: left;
+      line-height: 1.55;
+      font-size: 17px;
+    }
+    .info-box p { margin: 0 0 10px; }
+    .info-box p:last-child { margin-bottom: 0; }
+    .btn {
+      display: block;
+      margin-top: 14px;
+      text-align: center;
+      text-decoration: none;
+      background: #7c4d2b;
+      color: #fff3e6;
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: bold;
+      border: 1px solid #4e2f18;
+    }
+    .btn:hover { background: #5e381d; }
+    .footer-box { font-size: 15px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header-box">
+      <h1>ПОРТФОЛІО</h1>
+    </div>
+
+    <div class="card">
+      <div class="motto">МОЄ ЖИТТЄВЕ КРЕДО — ЗАВЖДИ ВПЕРЕД</div>
+      <img class="photo" src="mushroom.jpg" alt="Мухомор">
+
+      <div class="info-box">
+        <p><strong>Ім'я та прізвище:</strong> Буяненко Володимир</p>
+        <p><strong>Дата народження:</strong> 26.08.2010</p>
+        <p><strong>Місце навчання:</strong> Ніжинський ліцей</p>
+        <p><strong>Сфери інтересів:</strong> спати</p>
+      </div>
+
+      <a class="btn" href="page2.html">Перейти на 2 сторінку →</a>
+    </div>
+
+    <div class="footer-box">
+      2026 © Buyanenkovolodymyrrrr
+    </div>
+  </div>
+</body>
+</html>
